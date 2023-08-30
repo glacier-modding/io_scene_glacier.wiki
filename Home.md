@@ -1,1 +1,1 @@
-Please go to https://wiki.glaciermodding.org/blender
+Please go to https://glaciermodding.org/docs/blender/
