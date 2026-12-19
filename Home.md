@@ -1,1 +1,1 @@
-Please go to https://glaciermodding.org/docs/blender/
+Please go to https://glaciermodding.org/docs/modding/hitman/tools/blender/
